@@ -1,4 +1,4 @@
-<p align="center"><a href="README.en.md">English</a> · <a href="README.md">繁體中文</a> · <b>简体中文</b></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b></p>
 
 <!-- community-badges:start -->
 <p align="center">
