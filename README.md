@@ -56,3 +56,14 @@
 ## English
 
 **Multi-Function Downloader** (formerly OLdownloader) — a cross-platform high-speed download manager: built-in YouTube / Bilibili / TikTok parsing, multi-connection chunked acceleration, browser extension, ffmpeg integration, Traditional + Simplified Chinese UI. Windows (portable exe) & Android. Activated with a card key from the [OLITHM platform](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader).
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：多功能下載器 · YouTube / B站 / TikTok 下載 · 多線程加速（點開展開）</summary>
+
+**繁中**：多功能下載器、視頻下載器、YouTube 下載、B站下載、TikTok 下載、多線程加速、分塊下載、瀏覽器擴充、ffmpeg 合成、繁中介面、簡中介面
+
+**English**: multi-function downloader · video downloader · youtube downloader · bilibili downloader · tiktok downloader · multi-threaded download · chunked acceleration · browser extension · ffmpeg merge
+
+</details>

@@ -63,3 +63,14 @@ The downloader is activated with a card key purchased from the [OLITHM platform]
 ## License
 
 The downloader is a proprietary product. Product terms and card-key licensing are handled on the official platform. The source code of this repository is not the application source.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：多功能下載器 · YouTube / B站 / TikTok 下載 · 多線程加速（點開展開）</summary>
+
+**繁中**：多功能下載器、視頻下載器、YouTube 下載、B站下載、TikTok 下載、多線程加速、分塊下載、瀏覽器擴充、ffmpeg 合成、繁中介面、簡中介面
+
+**English**: multi-function downloader · video downloader · youtube downloader · bilibili downloader · tiktok downloader · multi-threaded download · chunked acceleration · browser extension · ffmpeg merge
+
+</details>
