@@ -6,7 +6,7 @@
   <img alt="Windows" src="https://img.shields.io/badge/platform-Windows%20%2F%20Android-0078D4?style=flat-square&logo=windows&logoColor=white">
 </p>
 
-<p align="center"><b>English</b> · <a href="README.md">繁體中文</a></p>
+<p align="center"><b>English</b> · <a href="README.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <!-- community-badges:start -->
 <p align="center">
