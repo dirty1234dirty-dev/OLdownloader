@@ -5,7 +5,7 @@
   <a href="https://github.com/dirty1234dirty-dev/OLdownloader/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dirty1234dirty-dev/OLdownloader?style=flat-square"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-8B5CF6?style=flat-square"></a>
   <a href="https://github.com/dirty1234dirty-dev/OLdownloader/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
-  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=OLdownloader"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+  <a href="https://www.olithm.com/me"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
 </p>
 <!-- community-badges:end -->
 
@@ -87,7 +87,7 @@
 - [支援與贊助](SUPPORT.md)：取得協助、企業合作、贊助這個專案
 - [Discussions](https://github.com/dirty1234dirty-dev/OLdownloader/discussions)：提問、分享用法、投票選下一批功能
 
-如果這個專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader) 支持後續維護。
+如果這個專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) 或 [olithm.com/me](https://www.olithm.com/me)（充值額度可同時用於 OlithmRouter 中轉，也視為贊助） 支持後續維護。
 <!-- community:end -->
 
 <details>
