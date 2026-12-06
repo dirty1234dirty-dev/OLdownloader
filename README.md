@@ -2,12 +2,34 @@
 
 # Multi-Function Downloader（原 OLdownloader）
 
-[![官網](https://img.shields.io/badge/官網-oldl.olithm.eu.cc-0a84ff?style=for-the-badge)](https://oldl.olithm.eu.cc)
+[![官網](https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-0a84ff?style=for-the-badge)](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader)
 [![下載 Windows](https://img.shields.io/badge/下載-Windows-2ea043?style=for-the-badge&logo=windows)](https://github.com/dirty1234dirty-dev/OLdownloader/releases/latest)
 [![下載 Android](https://img.shields.io/badge/下載-Android-2ea043?style=for-the-badge&logo=android)](https://github.com/dirty1234dirty-dev/OLdownloader/releases/latest)
 ![版本](https://img.shields.io/badge/版本-v1.1.5-blue?style=flat-square)
 
 跨平台**多功能高速下載器**：影片 / 音訊 / 一般檔案通通能下，內建解析、多連線加速與繁中介面。
+
+## OlithmRouter · 統一 LLM API 中轉站
+
+<div align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/router-banner-dark.png">
+      <img src="assets/router-banner-light.png" alt="OlithmRouter — 統一 LLM API 中轉站：一個 Key 接入 GPT、Claude、Gemini" width="100%">
+    </picture>
+  </a>
+</div>
+
+這些產品與專案都由 OLITHM 發布。[**OlithmRouter**](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader) 是 OLITHM 自營的 **統一 LLM API 中轉站**：**一個 API Key、一個 Base URL**，同一個域名原生支援 **OpenAI、Anthropic、Gemini** 三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi 等模型。Codex、Claude Code、Gemini CLI、OpenCode 只改一行 Base URL 即可使用；穩定分組可用率 99%+，上游真出錯才自動切換，模型絕不降級，按量計費、逐條可查。
+
+<p>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader"><img alt="官網" src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader"><img alt="模型廣場" src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%BB%A3%E5%A0%B4-%E5%8D%B3%E6%99%82%E5%83%B9%E6%A0%BC-2EA043?style=flat-square"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader"><img alt="API 文檔" src="https://img.shields.io/badge/API%20%E6%96%87%E6%AA%94-%E5%BF%AB%E9%80%9F%E9%96%8B%E5%A7%8B-0A84FF?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect"><img alt="Windows 客戶端" src="https://img.shields.io/badge/Windows%20%E5%AE%A2%E6%88%B6%E7%AB%AF-%E4%B8%80%E9%8D%B5%E9%85%8D%E7%BD%AE-0078D4?style=flat-square&logo=windows&logoColor=white"></a>
+</p>
+
+---
 
 ## 特色 / Features
 
@@ -23,12 +45,14 @@
 
 ## 卡號 / License
 
-配合 [OLITHM 發卡平台](https://olithm.eu.cc) 的卡號啟用：購卡後輸入卡號即綁定裝置，長期使用。
+配合 [OLITHM 平台](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader) 的卡號啟用：購卡後輸入卡號即綁定裝置，長期使用。
 
 ## 官網
 
-[oldl.olithm.eu.cc](https://oldl.olithm.eu.cc) — 下載、使用說明、常見問題與版本資訊。
+- 產品與帳號入口：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader)
+- 下載倉庫：[github.com/dirty1234dirty-dev/OLdownloader](https://github.com/dirty1234dirty-dev/OLdownloader)
+- 客服：[www.olithm.com/support](https://www.olithm.com/support)
 
 ## English
 
-**Multi-Function Downloader** (formerly OLdownloader) — a cross-platform high-speed download manager: built-in YouTube / Bilibili / TikTok parsing, multi-connection chunked acceleration, browser extension, ffmpeg integration, Traditional + Simplified Chinese UI. Windows (portable exe) & Android. Activated with a card key from the [OLITHM platform](https://olithm.eu.cc).
+**Multi-Function Downloader** (formerly OLdownloader) — a cross-platform high-speed download manager: built-in YouTube / Bilibili / TikTok parsing, multi-connection chunked acceleration, browser extension, ffmpeg integration, Traditional + Simplified Chinese UI. Windows (portable exe) & Android. Activated with a card key from the [OLITHM platform](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader).

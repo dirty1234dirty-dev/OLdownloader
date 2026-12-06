@@ -12,6 +12,28 @@
 
 A cross-platform **high-speed download manager** for video, audio, and ordinary files. It combines built-in parsers, multi-connection acceleration, and a browser extension in one desktop and mobile package.
 
+## OlithmRouter · Unified LLM API Gateway
+
+<div align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/router-banner-dark.png">
+      <img src="assets/router-banner-light.png" alt="OlithmRouter — unified LLM API gateway: one key for GPT, Claude, and Gemini" width="100%">
+    </picture>
+  </a>
+</div>
+
+Looking for what else OLITHM builds? [**OlithmRouter**](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader) is our own **unified LLM API gateway**: **one API key, one Base URL**. A single domain speaks the **OpenAI, Anthropic, and Gemini** protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, and more. Codex, Claude Code, Gemini CLI, and OpenCode connect by changing one line of Base URL. Stable groups hold a 99%+ availability rate, failover happens only when an upstream really errors, models are never silently downgraded, and usage is metered and itemised.
+
+<p>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader"><img alt="Website" src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader"><img alt="Model catalog" src="https://img.shields.io/badge/models-live%20pricing-2EA043?style=flat-square"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=OLdownloader"><img alt="API docs" src="https://img.shields.io/badge/API%20docs-quick%20start-0A84FF?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect"><img alt="One-click Windows client" src="https://img.shields.io/badge/Windows%20client-one--click%20setup-0078D4?style=flat-square&logo=windows&logoColor=white"></a>
+</p>
+
+---
+
 ## Features
 
 - **Multi-purpose** — built-in YouTube, Bilibili, and TikTok parsing, plus support for ordinary direct links.
