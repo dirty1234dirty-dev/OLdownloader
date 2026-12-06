@@ -1,0 +1,72 @@
+name: 🐞 錯誤回報 / Bug report
+description: 回報可重現的錯誤、失效連結或行為異常。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝回報。請先搜尋既有 Issue 與 Discussions，並移除金鑰、帳號、IP 等敏感資訊。
+        帳號、付款、授權問題請走 https://www.olithm.com/support。
+  - type: input
+    id: version
+    attributes:
+      label: 版本 / Version
+      description: 技能版本、Release 版本或 commit。
+      placeholder: v1.1.0 / commit abc1234
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台 / Platform
+      options:
+        - Windows
+        - Android
+        - macOS
+        - Linux
+        - Browser extension
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重現步驟 / Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 預期結果 / Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 實際結果 / Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日誌或錯誤訊息 / Logs or error messages
+      description: 請移除金鑰、帳號、IP 與其他敏感資訊。
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 確認 / Checklist
+      options:
+        - label: 我已搜尋既有 Issue 與 Discussions。
+          required: true
+        - label: 我已移除金鑰、帳號、IP 與其他敏感資訊。
+          required: true
+        - label: 這是可重現的錯誤，不是帳號、付款或授權問題。
+          required: true

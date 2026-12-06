@@ -1,0 +1,45 @@
+name: ✨ 功能建議 / Feature request
+description: 提出新功能、新範例、新文件或使用體驗改善。
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        請描述「問題」而不是只描述「解法」。我們會一起評估範圍、維護成本與相容性。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解決什麼問題？ / What problem are you solving?
+      placeholder: 目前的工作流在哪裡卡住？誰會受益？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建議做法 / Proposed solution
+      placeholder: 例如：支援新的作業系統、下載來源或錯誤提示。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 其他做法 / Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: 補充脈絡 / Additional context
+      description: 可附範例、截圖、參考連結或使用情境。
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 確認 / Checklist
+      options:
+        - label: 我已搜尋既有 Issue 與 Discussions。
+          required: true
+        - label: 這個建議與本專案的範圍相關。
+          required: true

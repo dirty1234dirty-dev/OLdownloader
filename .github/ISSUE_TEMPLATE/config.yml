@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用問題 / Usage questions
+    url: https://github.com/dirty1234dirty-dev/OLdownloader/discussions
+    about: 請先在 Discussions 提問，讓答案可以被其他人找到。
+  - name: 官方支援 / Official support
+    url: https://www.olithm.com/support
+    about: 帳號、付款、授權、企業合作與安全性問題請走官方支援。
