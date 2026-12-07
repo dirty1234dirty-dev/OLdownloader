@@ -1,0 +1,44 @@
+# NOTICE
+
+Multi-Function Downloader (formerly OLdownloader)
+Copyright (c) 2026 OLITHM
+
+This product is released under the MIT License (see `LICENSE`). It bundles or
+links against the third-party components below. Their licences apply to those
+components, not to the rest of this project.
+
+## Bundled in the Windows build
+
+| Component | Licence | Notes |
+|---|---|---|
+| [Python](https://www.python.org/) 3.12 | PSF-2.0 | Runtime |
+| [PySide6 / Qt 6](https://doc.qt.io/qtforpython-6/) | LGPL-3.0 | Desktop UI. `PySide6` wheels are dynamically linked; relinking is permitted under LGPL. |
+| [aiohttp](https://github.com/aio-libs/aiohttp) | Apache-2.0 | HTTP engine |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Unlicense | Site extractors, library mode |
+| [ffmpeg](https://ffmpeg.org/) (static build via `imageio-ffmpeg`) | LGPL-2.1+ (this build) | Audio/video muxing. Source: <https://ffmpeg.org/download.html> |
+| [cryptography](https://github.com/pyca/cryptography) | Apache-2.0 / BSD-3-Clause | Optional, HLS AES-128 |
+| [curl_cffi](https://github.com/lexiforest/curl_cffi) | MIT | Optional, browser impersonation |
+| [PyInstaller](https://pyinstaller.org/) | GPL-2.0 with bootloader exception | Packaging only |
+
+## Bundled in the Android build
+
+| Component | Licence | Notes |
+|---|---|---|
+| [Android SDK / platform](https://developer.android.com/) | Apache-2.0 | Platform, build-tools |
+| [org.json](https://github.com/douglascrockford/JSON-java) | Public domain | Provided by the Android platform |
+
+## Trademarks
+
+"Multi-Function Downloader", "OLdownloader", "OLITHM" and "Orbit Logic" are
+product names of their respective owner. The MIT licence grants copyright and
+patent rights in the source; it does not grant permission to use these names
+or logos to endorse a derived product.
+
+## Card-key verification
+
+Older commercial builds verify a card key against OLITHM's licensing service.
+The **free/community build** published on Releases has that gate compiled out
+(`build/build_windows.py --free`) and needs no key. If you build your own
+release, you can leave the gate dormant or point `license_server` at your own
+service; the signing key shipped in `ol_downloader/platform/_liccore.py` is
+only meaningful to OLITHM's own endpoint.

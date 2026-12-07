@@ -1,0 +1,14 @@
+/* The overlay's host element only. Everything inside the button lives in a
+ * shadow root in page-overlay.js, so site styles cannot reach it; this file
+ * exists so the host itself survives aggressive resets (some pages set
+ * `div { position: static !important }` or zero out z-index on everything).
+ */
+
+#oldownl-overlay-host {
+  all: initial !important;
+  position: fixed !important;
+  z-index: 2147483646 !important;
+  pointer-events: none !important;
+  contain: layout style !important;
+  direction: ltr !important;
+}

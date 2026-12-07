@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OLdownloader</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- license -->
+    <string name="menu_license">Card key</string>
+    <string name="license_lock_title">License required</string>
+    <string name="license_lock_message">This app is locked. Reason: %1$s. Enter a valid card key to continue.</string>
+    <string name="license_locked">Not activated</string>
+    <string name="license_checking">Verifying license…</string>
+    <string name="license_key_hint">Card key</string>
+    <string name="license_activate">Activate</string>
+    <string name="license_activating">Contacting the activation server…</string>
+    <string name="license_need_key">Please enter your card key.</string>
+
+    <!-- main menu -->
+    <string name="menu_add">Add URL</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_clear">Clear completed</string>
+    <string name="cleared_completed">Removed %1$d completed task(s)</string>
+
+    <!-- action bar subtitle -->
+    <string name="subtitle_speed">%1$d active · %2$s</string>
+
+    <!-- task row actions -->
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_redownload">Redownload</string>
+    <string name="action_open_folder">Open folder</string>
+    <string name="action_copy_path">Copy output path</string>
+    <string name="action_remove">Remove from list</string>
+    <string name="confirm_redownload">Redownload “%1$s”? The current file and its resume data will be deleted.</string>
+    <string name="confirm_remove">Remove “%1$s” from the list?</string>
+    <string name="no_output_path">This task has no output file yet.</string>
+    <string name="folder_fallback">No file manager found — path copied: %1$s</string>
+    <string name="copied">Copied to clipboard</string>
+
+    <!-- statuses -->
+    <string name="status_waiting">Waiting</string>
+    <string name="status_running">Running</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_failed">Failed</string>
+
+    <!-- add dialog -->
+    <string name="add_title">Add download</string>
+    <string name="lbl_url">URL</string>
+    <string name="lbl_name">File name (optional)</string>
+    <string name="lbl_workers">Connections per file</string>
+    <string name="add_start">Start</string>
+    <string name="err_url_empty">Enter a URL</string>
+    <string name="err_url_scheme">Only http:// or https:// URLs are supported</string>
+    <string name="added">Task added</string>
+
+    <!-- settings -->
+    <string name="lbl_max_tasks">Concurrent tasks (1–64)</string>
+    <string name="lbl_subworkers">Connections per file (1–64)</string>
+    <string name="lbl_retries">Max retries per attempt</string>
+    <string name="lbl_timeout">Network timeout (seconds)</string>
+    <string name="lbl_speed_limit">Speed limit (KB/s, 0 = unlimited)</string>
+    <string name="lbl_folder">Download folder</string>
+    <string name="lbl_user_agent">User agent</string>
+    <string name="lbl_notify">Notify when a download completes</string>
+    <string name="lbl_wifi_only">Download on Wi-Fi only</string>
+    <string name="lbl_foreground">Foreground service while downloading</string>
+    <string name="hint_folder">/storage/emulated/0/Download</string>
+    <string name="hint_user_agent">Browser user agent</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_folder_default">Use default folder</string>
+    <string name="btn_folder_app">Use app folder</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <!-- notifications -->
+    <string name="notif_channel_downloads">Downloads</string>
+    <string name="notif_channel_done">Completed</string>
+    <string name="notif_title">OLdownloader</string>
+    <string name="notif_idle">Idle</string>
+    <string name="notif_active">%1$d downloading · %2$s</string>
+    <string name="notif_done_title">Download complete</string>
+    <string name="yt_title">YouTube download</string>
+    <string name="yt_resolving">Resolving video…</string>
+    <string name="yt_failed">Could not resolve this video</string>
+    <string name="yt_playlist">This is a playlist — open a single video to download it</string>
+    <string name="yt_quality">Quality</string>
+    <string name="yt_audio">Audio</string>
+    <string name="yt_download">Download video + audio</string>
+    <string name="yt_video_only">Video only</string>
+    <string name="yt_audio_only">Audio only</string>
+    <string name="yt_mux_hint">Video and audio are merged into one MP4 on this device.</string>
+    <string name="yt_empty">No downloadable streams found</string>
+</resources>

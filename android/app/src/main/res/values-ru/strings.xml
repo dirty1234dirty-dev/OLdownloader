@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OLdownloader</string>
+    <string name="settings_title">Настройки</string>
+
+    <!-- license -->
+    <string name="menu_license">Ключ-карта</string>
+    <string name="license_lock_title">Требуется лицензия</string>
+    <string name="license_lock_message">Приложение заблокировано. Причина: %1$s. Введите действующий ключ, чтобы продолжить.</string>
+    <string name="license_locked">Не активировано</string>
+    <string name="license_checking">Проверка лицензии…</string>
+    <string name="license_key_hint">Ключ-карта</string>
+    <string name="license_activate">Активировать</string>
+    <string name="license_activating">Связь с сервером активации…</string>
+    <string name="license_need_key">Введите ключ.</string>
+
+    <!-- main menu -->
+    <string name="menu_add">Добавить ссылку</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_clear">Очистить завершённые</string>
+    <!-- Count-agnostic phrasing: Russian has four plural categories and this
+         string is read through getString(), not getQuantityString(). -->
+    <string name="cleared_completed">Удалено завершённых задач: %1$d</string>
+
+    <!-- action bar subtitle -->
+    <string name="subtitle_speed">активных: %1$d · %2$s</string>
+
+    <!-- task row actions -->
+    <string name="action_pause">Пауза</string>
+    <string name="action_resume">Продолжить</string>
+    <string name="action_retry">Повторить</string>
+    <string name="action_redownload">Скачать снова</string>
+    <string name="action_open_folder">Открыть папку</string>
+    <string name="action_copy_path">Скопировать путь</string>
+    <string name="action_remove">Убрать из списка</string>
+    <string name="confirm_redownload">Скачать «%1$s» заново? Текущий файл и данные о возобновлении будут удалены.</string>
+    <string name="confirm_remove">Убрать «%1$s» из списка?</string>
+    <string name="no_output_path">Для этой задачи ещё нет файла.</string>
+    <string name="folder_fallback">Файловый менеджер не найден — путь скопирован: %1$s</string>
+    <string name="copied">Скопировано в буфер обмена</string>
+
+    <!-- statuses -->
+    <string name="status_waiting">В очереди</string>
+    <string name="status_running">Загрузка</string>
+    <string name="status_paused">Пауза</string>
+    <string name="status_completed">Завершено</string>
+    <string name="status_failed">Ошибка</string>
+
+    <!-- add dialog -->
+    <string name="add_title">Добавить загрузку</string>
+    <string name="lbl_url">Ссылка</string>
+    <string name="lbl_name">Имя файла (необязательно)</string>
+    <string name="lbl_workers">Соединений на файл</string>
+    <string name="add_start">Запустить</string>
+    <string name="err_url_empty">Введите ссылку</string>
+    <string name="err_url_scheme">Поддерживаются только ссылки http:// или https://</string>
+    <string name="added">Задача добавлена</string>
+
+    <!-- settings -->
+    <string name="lbl_max_tasks">Одновременных задач (1–64)</string>
+    <string name="lbl_subworkers">Соединений на файл (1–64)</string>
+    <string name="lbl_retries">Максимум повторов за попытку</string>
+    <string name="lbl_timeout">Тайм-аут сети (секунды)</string>
+    <string name="lbl_speed_limit">Ограничение скорости (КБ/с, 0 — без ограничения)</string>
+    <string name="lbl_folder">Папка загрузок</string>
+    <string name="lbl_user_agent">User agent</string>
+    <string name="lbl_notify">Уведомлять о завершении загрузки</string>
+    <string name="lbl_wifi_only">Загружать только по Wi-Fi</string>
+    <string name="lbl_foreground">Фоновая служба во время загрузки</string>
+    <string name="hint_folder">/storage/emulated/0/Download</string>
+    <string name="hint_user_agent">User agent браузера</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_folder_default">Использовать папку по умолчанию</string>
+    <string name="btn_folder_app">Использовать папку приложения</string>
+    <string name="settings_saved">Настройки сохранены</string>
+
+    <!-- notifications -->
+    <string name="notif_channel_downloads">Загрузки</string>
+    <string name="notif_channel_done">Завершённые</string>
+    <string name="notif_title">OLdownloader</string>
+    <string name="notif_idle">Простой</string>
+    <string name="notif_active">Загрузок: %1$d · %2$s</string>
+    <string name="notif_done_title">Загрузка завершена</string>
+</resources>

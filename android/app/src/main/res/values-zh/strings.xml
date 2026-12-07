@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OLdownloader</string>
+    <string name="settings_title">設定</string>
+
+    <!-- license -->
+    <string name="menu_license">授權卡號</string>
+    <string name="license_lock_title">需要授權</string>
+    <string name="license_lock_message">應用已鎖定。原因：%1$s。請輸入有效卡號以繼續使用。</string>
+    <string name="license_locked">未啟用</string>
+    <string name="license_checking">正在驗證授權…</string>
+    <string name="license_key_hint">卡號</string>
+    <string name="license_activate">啟用</string>
+    <string name="license_activating">正在連線啟用伺服器…</string>
+    <string name="license_need_key">請輸入卡號。</string>
+
+    <!-- main menu -->
+    <string name="menu_add">新增網址</string>
+    <string name="menu_settings">設定</string>
+    <string name="menu_clear">清除已完成</string>
+    <string name="cleared_completed">已移除 %1$d 個已完成任務</string>
+
+    <!-- action bar subtitle -->
+    <string name="subtitle_speed">%1$d 個進行中 · %2$s</string>
+
+    <!-- task row actions -->
+    <string name="action_pause">暫停</string>
+    <string name="action_resume">繼續</string>
+    <string name="action_retry">重試</string>
+    <string name="action_redownload">重新下載</string>
+    <string name="action_open_folder">開啟資料夾</string>
+    <string name="action_copy_path">複製檔案路徑</string>
+    <string name="action_remove">從清單移除</string>
+    <string name="confirm_redownload">要重新下載「%1$s」嗎？目前的檔案與續傳資料將被刪除。</string>
+    <string name="confirm_remove">要將「%1$s」從清單移除嗎？</string>
+    <string name="no_output_path">此任務尚未產出檔案。</string>
+    <string name="folder_fallback">找不到檔案管理員 — 已複製路徑：%1$s</string>
+    <string name="copied">已複製到剪貼簿</string>
+
+    <!-- statuses -->
+    <string name="status_waiting">等待中</string>
+    <string name="status_running">下載中</string>
+    <string name="status_paused">已暫停</string>
+    <string name="status_completed">已完成</string>
+    <string name="status_failed">失敗</string>
+
+    <!-- add dialog -->
+    <string name="add_title">新增下載</string>
+    <string name="lbl_url">網址</string>
+    <string name="lbl_name">檔案名稱（選填）</string>
+    <string name="lbl_workers">單檔連線數</string>
+    <string name="add_start">開始</string>
+    <string name="err_url_empty">請輸入網址</string>
+    <string name="err_url_scheme">僅支援 http:// 或 https:// 網址</string>
+    <string name="added">已加入任務</string>
+
+    <!-- settings -->
+    <string name="lbl_max_tasks">同時下載任務數（1–64）</string>
+    <string name="lbl_subworkers">單檔連線數（1–64）</string>
+    <string name="lbl_retries">每次嘗試的最大重試次數</string>
+    <string name="lbl_timeout">網路逾時（秒）</string>
+    <string name="lbl_speed_limit">速度上限（KB/s，0 為不限速）</string>
+    <string name="lbl_folder">下載資料夾</string>
+    <string name="lbl_user_agent">User-Agent</string>
+    <string name="lbl_notify">下載完成時通知</string>
+    <string name="lbl_wifi_only">僅在 Wi-Fi 下載</string>
+    <string name="lbl_foreground">下載時使用前景服務</string>
+    <string name="hint_folder">/storage/emulated/0/Download</string>
+    <string name="hint_user_agent">瀏覽器 User-Agent</string>
+    <string name="btn_save">儲存</string>
+    <string name="btn_folder_default">使用預設資料夾</string>
+    <string name="btn_folder_app">使用應用程式資料夾</string>
+    <string name="settings_saved">設定已儲存</string>
+
+    <!-- notifications -->
+    <string name="notif_channel_downloads">下載</string>
+    <string name="notif_channel_done">完成</string>
+    <string name="notif_title">OLdownloader</string>
+    <string name="notif_idle">閒置</string>
+    <string name="notif_active">%1$d 個下載中 · %2$s</string>
+    <string name="notif_done_title">下載完成</string>
+    <string name="yt_title">YouTube 下載</string>
+    <string name="yt_resolving">解析影片中…</string>
+    <string name="yt_failed">無法解析此影片</string>
+    <string name="yt_playlist">這是播放清單——請開啟單一影片再下載</string>
+    <string name="yt_quality">畫質</string>
+    <string name="yt_audio">音訊</string>
+    <string name="yt_download">下載影片＋音訊</string>
+    <string name="yt_video_only">僅影片</string>
+    <string name="yt_audio_only">僅音訊</string>
+    <string name="yt_mux_hint">會在本機把影片與音訊合併成一個 MP4。</string>
+    <string name="yt_empty">找不到可下載的串流</string>
+</resources>
