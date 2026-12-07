@@ -210,13 +210,38 @@ def ensure_keystore() -> Path:
     return keystore
 
 
-def build() -> None:
+def build(free: bool = False) -> None:
     missing = TOOLS.missing()
     if missing:
         raise SystemExit(
             "toolchain incomplete, run --check (missing: %s)"
             % ", ".join(missing))
 
+    # ``--free`` flips ``License.FREE_BUILD`` in place for the duration of the
+    # build (the constant is compile-time, so the dex carries no gate at all),
+    # then restores the source so a checkout is never left dirty.
+    license_java = JAVA_DIR / "com" / "oldownloader" / "app" / "License.java"
+    original = license_java.read_text(encoding="utf-8")
+    apk_path = APK_PATH
+    if free:
+        patched = original.replace(
+            "public static final boolean FREE_BUILD = false;",
+            "public static final boolean FREE_BUILD = true;")
+        if patched == original:
+            raise SystemExit("FREE_BUILD constant not found in %s" % license_java)
+        license_java.write_text(patched, encoding="utf-8")
+        apk_path = DIST_DIR / "OLdownloader-free.apk"
+        print("== free edition: License.FREE_BUILD = true")
+
+    try:
+        _build(apk_path)
+    finally:
+        if free:
+            license_java.write_text(original, encoding="utf-8")
+            print("== free edition: License.java restored")
+
+
+def _build(apk_path: Path) -> None:
     if OUT_DIR.exists():
         shutil.rmtree(str(OUT_DIR))
     for sub in ("gen", "classes", "dex"):
@@ -291,23 +316,23 @@ def build() -> None:
     keystore = ensure_keystore()
 
     print("== 9/10 apksigner sign")
-    if APK_PATH.exists():
-        APK_PATH.unlink()
+    if apk_path.exists():
+        apk_path.unlink()
     run(signer_cmd(
         "sign",
         "--ks", rel(keystore),
         "--ks-key-alias", "ol",
         "--ks-pass", "pass:android",
         "--key-pass", "pass:android",
-        "--out", rel(APK_PATH),
+        "--out", rel(apk_path),
         rel(aligned),
     ))
 
     print("== 10/10 apksigner verify")
-    run(signer_cmd("verify", "--verbose", rel(APK_PATH)))
+    run(signer_cmd("verify", "--verbose", rel(apk_path)))
 
-    size = APK_PATH.stat().st_size
-    print("BUILD OK: %s (%d bytes)" % (APK_PATH, size))
+    size = apk_path.stat().st_size
+    print("BUILD OK: %s (%d bytes)" % (apk_path, size))
 
 
 TOOLS = Toolchain()
@@ -317,10 +342,12 @@ def main(argv: list) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true",
                         help="only verify that the toolchain is present")
+    parser.add_argument("--free", action="store_true",
+                        help="free/community edition (card-key gate compiled out)")
     args = parser.parse_args(argv)
     if args.check:
         return check_toolchain()
-    build()
+    build(free=args.free)
     return 0
 
 
