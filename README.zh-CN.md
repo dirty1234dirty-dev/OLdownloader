@@ -2,7 +2,7 @@
 
 **开源 · 完全免费 · 无需卡密。**
 
-本项目已以 MIT 协议开源；[Releases](https://github.com/dirty1234dirty-dev/OLdownloader/releases/latest)
+本项目已以 GNU AGPL-3.0 协议开源；[Releases](https://github.com/dirty1234dirty-dev/OLdownloader/releases/latest)
 上的版本是**免费版**：免卡密、免激活、免注册，下载即可用。
 
 ## 这是什么
@@ -56,7 +56,7 @@ python build/build_windows.py --onefile --free   # 免费版（闸门编译掉�
 
 ## 授权
 
-MIT，见 [`LICENSE`](LICENSE)。第三方组件与其授权列在 [`NOTICE`](NOTICE)。
+AGPL-3.0，见 [`LICENSE`](LICENSE)。第三方组件与其授权列在 [`NOTICE`](NOTICE)。
 
 ## 产品
 

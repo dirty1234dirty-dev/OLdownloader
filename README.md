@@ -3,7 +3,7 @@
   <a href="https://olithm.com/"><img alt="Website" src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/dirty1234dirty-dev/OLdownloader/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-Releases-2EA043?style=flat-square&logo=github&logoColor=white"></a>
   <img alt="Version" src="https://img.shields.io/badge/version-v1.1.6-blue?style=flat-square">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-2EA043?style=flat-square">
+  <img alt="AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-3DA639?style=flat-square">
   <img alt="Free" src="https://img.shields.io/badge/price-free%20%C2%B7%20no%20card%20key-8B5CF6?style=flat-square">
   <img alt="Windows" src="https://img.shields.io/badge/platform-Windows%20%2F%20Android-0078D4?style=flat-square&logo=windows&logoColor=white">
 </p>
@@ -26,11 +26,11 @@ multi-connection engine that writes straight into the final file, an M3U8/HLS pr
 parser registry with yt-dlp built in, a Fluent-style PySide6 desktop UI, a headless `oldl`
 command line, a pure-Java Android app, and an MV3 browser extension sharing one loopback queue.
 
-**Free and open source.** The project is published under the MIT licence, and the build on
+**Free and open source.** The project is published under the GNU AGPL-3.0 licence, and the build on
 [Releases](https://github.com/dirty1234dirty-dev/OLdownloader/releases/latest) is the
 **free edition — no card key, no activation, no account**. Run it and download.
 
-> 本專案已開源（MIT）並且**完全免費**：Releases 上的版本無需卡密、免啟用、免註冊。
+> 本專案已開源（AGPL-3.0）並且**完全免費**：Releases 上的版本無需卡密、免啟用、免註冊。
 
 ## OlithmRouter · Unified LLM API Gateway
 
@@ -202,7 +202,7 @@ QT_QPA_PLATFORM=offscreen python -m unittest discover -s tests -t .
 
 ## Licence
 
-MIT — see [`LICENSE`](LICENSE). Third-party components and their licences are listed in
+AGPL-3.0 — see [`LICENSE`](LICENSE). Third-party components and their licences are listed in
 [`NOTICE`](NOTICE).
 
 ## Products
